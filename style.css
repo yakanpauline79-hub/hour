@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Arial', sans-serif;
+}
+
+#clock {
+  font-size: 48px;
+  font-weight: bold;
+  color: #fff;
+
+  /* Effet lumineux */
+  text-shadow:
+    0 0 5px #fff,
+    0 0 10px #d2c706,
+    0 0 20px #591de4,
+    0 0 40px #b856bd;
+}
